@@ -8,9 +8,9 @@ var KM_BRANDS = [
     tag: 'Rolls, nigiri, sashimi & poke — rolled fresh every morning.', search: 'sushi near me' },
   { slug: 'hururuk', name: 'RAMYUN HURURUK', ko: '라면 후루룩', color: '#e4572e', page: 'hururuk/', img: 'img/brands/hururuk/001.jpg',
     tag: 'Korean ramyun bar — 50+ ramyuns, cooked your way with up to 5 toppings.', search: 'ramen near me' },
-  { slug: 'bbq-chicken', name: 'BBQ CHICKEN', ko: '비비큐 치킨', color: '#c1121f', page: 'bbq-chicken/', img: 'img/food/dakgangjeong.jpg',
+  { slug: 'bbq-chicken', name: 'BBQ CHICKEN', ko: '비비큐 치킨', color: '#c1121f', page: 'bbq-chicken/', img: 'img/food/menu-dakgangjeong.jpg',
     tag: 'Crispy Korean fried chicken — sweet, spicy and double-fried.', search: 'korean fried chicken near me' },
-  { slug: 'bibib', name: 'BIBIB', ko: '비빕', color: '#2a9d8f', page: 'bibib/', img: 'img/food/bibimbap.jpg',
+  { slug: 'bibib', name: 'BIBIB', ko: '비빕', color: '#2a9d8f', page: 'bibib/', img: 'img/food/menu-bibimbap.jpg',
     tag: 'Korean kitchen — bibimbap, bulgogi, banchan and home-style plates.', search: 'korean food near me' },
   { slug: 'pang', name: 'PANG', ko: '팡', color: '#f08a24', page: 'pang/', img: 'img/brands/pang-badge.png', contain: true,
     tag: 'Bakery & cafe — fresh-baked breads, pastries and drinks.', search: 'bakery near me' }
@@ -34,17 +34,17 @@ var KM_STORES = [
 /* 브랜드 페이지 대표 메뉴 (라면 후루룩은 assets/menu-hururuk.json 에서 자동으로 읽음 — 토스트 메뉴표와 같은 데이터) */
 var KM_MENUS = {
   'bbq-chicken': [
-    { cat: 'Chicken', en: 'Korean Fried Chicken', ko: '후라이드 치킨', img: 'img/food/dakgangjeong.jpg' },
-    { cat: 'Chicken', en: 'Sweet & Spicy Dakgangjeong', ko: '닭강정', img: 'img/food/dakgangjeong.jpg' }
+    { cat: 'Chicken', en: 'Korean Fried Chicken', ko: '후라이드 치킨', img: 'img/food/menu-dakgangjeong.jpg' },
+    { cat: 'Chicken', en: 'Sweet & Spicy Dakgangjeong', ko: '닭강정', img: 'img/food/menu-dakgangjeong.jpg' }
   ],
   bibib: [
-    { cat: 'Rice', en: 'Bibimbap', ko: '비빔밥', img: 'img/food/bibimbap.jpg' },
-    { cat: 'Plates', en: 'Beef Bulgogi', ko: '불고기', img: 'img/food/bulgogi.jpg' },
-    { cat: 'Plates', en: 'Japchae', ko: '잡채', img: 'img/food/japchae.jpg' },
-    { cat: 'Soup', en: 'Kimchi Jjigae', ko: '김치찌개', img: 'img/food/kimchi-jjigae.jpg' },
-    { cat: 'Soup', en: 'Sundubu Jjigae', ko: '순두부찌개', img: 'img/food/sundubu.jpg' },
-    { cat: 'Snacks', en: 'Tteokbokki', ko: '떡볶이', img: 'img/food/tteokbokki.jpg' },
-    { cat: 'Snacks', en: 'Haemul Pajeon', ko: '해물파전', img: 'img/food/pajeon.jpg' },
+    { cat: 'Rice', en: 'Bibimbap', ko: '비빔밥', img: 'img/food/menu-bibimbap.jpg' },
+    { cat: 'Plates', en: 'Beef Bulgogi', ko: '불고기', img: 'img/food/menu-bulgogi.jpg' },
+    { cat: 'Plates', en: 'Japchae', ko: '잡채', img: 'img/food/menu-japchae.jpg' },
+    { cat: 'Soup', en: 'Kimchi Jjigae', ko: '김치찌개', img: 'img/food/menu-kimchi-jjigae.jpg' },
+    { cat: 'Soup', en: 'Sundubu Jjigae', ko: '순두부찌개', img: 'img/food/menu-sundubu.jpg' },
+    { cat: 'Snacks', en: 'Tteokbokki', ko: '떡볶이', img: 'img/food/menu-tteokbokki.jpg' },
+    { cat: 'Snacks', en: 'Haemul Pajeon', ko: '해물파전', img: 'img/food/menu-pajeon.jpg' },
     { cat: 'Banchan', en: 'Banchan', ko: '반찬', img: 'img/food/km-banchan.jpg' }
   ],
   pang: []

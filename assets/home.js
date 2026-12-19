@@ -45,15 +45,15 @@ var KM = {
     { img: './img/food/km-sashimi-platter.jpg', en: 'Sashimi Platter',  ko: '모둠 회',    price: 'Sushi King' },
     { img: './img/food/km-chirashi-tray.jpg', en: 'Chirashi Tray',      ko: '회덮밥',     price: 'Sushi King' },
     { img: './img/food/km-samgak.jpg',        en: 'Samgak Kimbap',      ko: '삼각김밥',   price: 'Grab & go' },
-    { img: './img/food/japchae.jpg',       en: 'Japchae',            ko: '잡채',       price: '$8.99' },
-    { img: './img/food/gimbap.jpg',        en: 'Kimbap',             ko: '김밥',       price: '$6.99' },
-    { img: './img/food/tteokbokki.jpg',    en: 'Tteokbokki',         ko: '떡볶이',     price: '$7.49' },
-    { img: './img/food/bulgogi.jpg',       en: 'Beef Bulgogi',       ko: '불고기',     price: '$12.99' },
-    { img: './img/food/dakgangjeong.jpg',  en: 'Dakgangjeong',       ko: '닭강정',     price: '$10.99' },
-    { img: './img/food/pajeon.jpg',        en: 'Seafood Pajeon',     ko: '해물파전',   price: '$8.49' },
-    { img: './img/food/kimchi-jjigae.jpg', en: 'Kimchi Jjigae',      ko: '김치찌개',   price: '$9.99' },
-    { img: './img/food/sundubu.jpg',       en: 'Sundubu Jjigae',     ko: '순두부찌개', price: '$9.99' },
-    { img: './img/food/bibimbap.jpg',      en: 'Bibimbap Bowl',      ko: '비빔밥',     price: '$10.49' }
+    { img: './img/food/menu-japchae.jpg',       en: 'Japchae',            ko: '잡채',       price: '$8.99' },
+    { img: './img/food/menu-gimbap.jpg',        en: 'Kimbap',             ko: '김밥',       price: '$6.99' },
+    { img: './img/food/menu-tteokbokki.jpg',    en: 'Tteokbokki',         ko: '떡볶이',     price: '$7.49' },
+    { img: './img/food/menu-bulgogi.jpg',       en: 'Beef Bulgogi',       ko: '불고기',     price: '$12.99' },
+    { img: './img/food/menu-dakgangjeong.jpg',  en: 'Dakgangjeong',       ko: '닭강정',     price: '$10.99' },
+    { img: './img/food/menu-pajeon.jpg',        en: 'Seafood Pajeon',     ko: '해물파전',   price: '$8.49' },
+    { img: './img/food/menu-kimchi-jjigae.jpg', en: 'Kimchi Jjigae',      ko: '김치찌개',   price: '$9.99' },
+    { img: './img/food/menu-sundubu.jpg',       en: 'Sundubu Jjigae',     ko: '순두부찌개', price: '$9.99' },
+    { img: './img/food/menu-bibimbap.jpg',      en: 'Bibimbap Bowl',      ko: '비빔밥',     price: '$10.49' }
   ],
 
   // SNS 계정
@@ -119,6 +119,8 @@ var KM = {
   // 구글 드라이브 공유 링크 → 바로 보이는 이미지 주소
   function photoUrl(u) {
     u = String(u || '').trim(); if (!u) return '';
+    // 2026-12-18 사진 교체: 시트에 남은 옛 음식 사진 주소 → 새 Canva 사진
+    u = u.replace(/(img\/food\/)(bibimbap|bulgogi|dakgangjeong|gimbap|japchae|kimchi-jjigae|pajeon|sundubu|tteokbokki)\.jpg/, '$1menu-$2.jpg');
     var m = u.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?(?:export=\w+&)?id=|thumbnail\?id=)([\w-]{20,})/);
     return m ? 'https://drive.google.com/thumbnail?id=' + m[1] + '&sz=w1200' : u;
   }
