@@ -61,7 +61,7 @@ var KM = {
     { k: 'ig', name: 'Instagram', handle: '@kimchimartmiami', url: 'https://www.instagram.com/kimchimartmiami' },
     { k: 'yt', name: 'YouTube',   handle: '@kimchimarttv',    url: 'https://www.youtube.com/@kimchimarttv' },
     { k: 'tt', name: 'TikTok',    handle: '@kimchimartmiami', url: 'https://www.tiktok.com/@kimchimartmiami' },
-    { k: 'tt', name: 'TikTok',    handle: '@kimchimarttv',    url: 'https://www.tiktok.com/@kimchimarttv' }
+    { k: 'tt', name: 'TikTok',    handle: '@kimchimartmiami_', url: 'https://www.tiktok.com/@kimchimartmiami_' }
   ],
   // 홈에 보여줄 YouTube 영상 — 영상 주소 youtube.com/shorts/XXXX 의 XXXX 만 넣으면 됨
   videos: [
