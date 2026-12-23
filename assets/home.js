@@ -358,7 +358,7 @@ var KM = {
     var best = null, bd = 1e9;
     KM.stores.forEach(function (s) { var d = km(pt, GEO[s.id]); if (d < bd) { bd = d; best = s; } });
     showStore(best, bd);
-    fMsg.textContent = bd > 60 ? 'Our closest store is ' + Math.round(bd / 1.609) + ' miles away — West Palm Beach opens late 2026!' : 'Closest store: ' + best.city;
+    fMsg.textContent = bd > 60 ? 'Our closest store is ' + Math.round(bd / 1.609) + ' miles away — West Palm Beach opens April 2027!' : 'Closest store: ' + best.city;
   }
   if (fCard) {
     fCity.innerHTML = KM.stores.map(function (s) { return '<button type="button" data-id="' + s.id + '">' + s.city + '</button>'; }).join('');
@@ -377,7 +377,7 @@ var KM = {
           .catch(function () { fMsg.textContent = 'We couldn’t find that ZIP code — try a city name.'; });
         return;
       }
-      if (/west palm|palm beach|boynton|lake worth|jupiter|wellington/.test(q)) { fMsg.textContent = 'West Palm Beach opens late Nov / early Dec 2026 — closest today:'; showStore(KM.stores.filter(function (s) { return s.id === 'coral'; })[0]); return; }
+      if (/west palm|palm beach|boynton|lake worth|jupiter|wellington/.test(q)) { fMsg.textContent = 'West Palm Beach opens April 2027 — closest today:'; showStore(KM.stores.filter(function (s) { return s.id === 'coral'; })[0]); return; }
       for (var id in NEAR) if (NEAR[id].indexOf(q) > -1 || q.indexOf(id) > -1 || NEAR[id].split(' ').some(function (w) { return w.length > 3 && q.indexOf(w) > -1; })) {
         fMsg.textContent = 'Closest store:'; showStore(KM.stores.filter(function (s) { return s.id === id; })[0]); return;
       }

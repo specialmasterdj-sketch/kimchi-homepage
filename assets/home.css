@@ -109,6 +109,9 @@
 .store .rt b{color:var(--ink)}
 .store .rt a{color:var(--green);text-decoration:underline;text-underline-offset:2px}
 .store.soon .inner{padding:24px}
+/* 2026-12-23: West Palm Beach poster is portrait — show the whole picture (date is at the bottom) */
+.store.soon .ph{aspect-ratio:416/523;background:#f6ecd0}
+.store.soon .ph img{object-fit:contain}
 .trust{display:flex;gap:28px;align-items:center;flex-wrap:wrap;margin-top:22px;padding:18px 22px;border:1px solid var(--line);border-radius:16px;background:#fff}
 .trust .g{font-family:var(--head);font-weight:900;font-size:2.4rem;line-height:1}
 .trust .st{color:#f5a623;font-size:1.2rem;letter-spacing:2px}
